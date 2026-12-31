@@ -1025,8 +1025,8 @@
      "items": [
       {
        "id": "2-7-P-1-1",
-       "ar": "استخدام تقنيات تشفير قوية وفق المستوى المتقدم في المعايير الوطنية للتشفير NCS-1:2020.",
-       "en": "Use strong encryption at the advanced level of the National Cryptographic Standards (NCS-1:2020).",
+       "ar": "استخدام تقنيات تشفير قوية وفق المستوى المتقدم في المعايير الوطنية للتشفير NCS-1:2020، وقد حلت محلها NCS-2:2026.",
+       "en": "Use strong encryption at the advanced level of the National Cryptographic Standards (NCS-1:2020), since replaced by NCS-2:2026.",
        "public": "optional"
       },
       {
@@ -1050,8 +1050,8 @@
      "items": [
       {
        "id": "2-7-T-1-1",
-       "ar": "استخدام تقنيات تشفير قوية وفق المستوى المتقدم في المعايير الوطنية للتشفير NCS-1:2020.",
-       "en": "Use strong encryption at the advanced level of the National Cryptographic Standards (NCS-1:2020).",
+       "ar": "استخدام تقنيات تشفير قوية وفق المستوى المتقدم في المعايير الوطنية للتشفير NCS-1:2020، وقد حلت محلها NCS-2:2026.",
+       "en": "Use strong encryption at the advanced level of the National Cryptographic Standards (NCS-1:2020), since replaced by NCS-2:2026.",
        "public": "optional"
       },
       {
